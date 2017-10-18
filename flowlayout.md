@@ -1,6 +1,11 @@
-http://jsfiddle.net/GLf7m/2/
+## 參考
 
-http://www.wibibi.com/info.php?tid=168
+* http://jsfiddle.net/GLf7m/2/
+* http://www.wibibi.com/info.php?tid=168
+
+## 範例
+
+* https://github.com/cccnqu/wd106b/tree/master/example/flowlayout
 
 ```html
 <html>
@@ -27,4 +32,5 @@ http://www.wibibi.com/info.php?tid=168
 </body>
 </html>
 ```
+
 
