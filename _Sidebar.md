@@ -4,3 +4,4 @@
 * [經典排版](layout)
 * [node.js](nodejs)
 * [server](server)
+* [時程表](lecture)
