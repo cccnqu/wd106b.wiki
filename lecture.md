@@ -13,6 +13,6 @@
 * 第 13 周 : jQuery -- 主要用來查詢 DOM 的函式庫
 * 第 14 周 : Firebase -- 讓網頁也可以儲存資料，不須架網站。
 * 第 15 周 : Vue.js 1 -- 先進的前端單頁應用框架
-* 第 16 周 : Vue.js 2 -- vue init webpack <project>
+* 第 16 周 : Vue.js 2 -- vue init webpack (project)
 * 第 17 周 : 期末專案繳交
 * 第 18 周 : 期末專案繳交
