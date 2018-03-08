@@ -10,7 +10,7 @@
 * 第 10 周 : 期中考解答
 * 第 11 周 : DOM 與 HTML 中的 JavaScript 物件
 * 第 12 周 : jQuery
-* 第 13 周 : Vanilla.js
+* 第 13 周 : Vanilla.js -- 原生的 JavaScript API
 * 第 14 周 : Firebase
 * 第 15 周 : Vue.js 1
 * 第 16 周 : Vue.js 2
