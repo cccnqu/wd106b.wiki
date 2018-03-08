@@ -7,9 +7,9 @@
 * 第 7 周 : Node.js -- 檔案與函式庫
 * 第 8 周 : Node.js -- 模組/引用/npm/package.json
 * 第 9 周 : 期中考
-* 第 10 周 : DOM 與 HTML 中的 JavaScript 物件
-* 第 11 周 : Electron.js -- 用 HTML/CSS/JavaScript 寫桌面程式
-* 第 12 周 : Vanilla.js -- 原生的 JavaScript API
+* 第 10 周 : DOM+JS 1 -- DOM 與 HTML 中的 JavaScript 物件
+* 第 11 周 : DOM+JS 2 -- (又稱為 Vanilla.js)
+* 第 12 周 : Electron.js -- 用 HTML/CSS/JavaScript 寫桌面程式
 * 第 13 周 : jQuery -- 主要用來查詢 DOM 的函式庫
 * 第 14 周 : Firebase -- 讓網頁也可以儲存資料，不須架網站。
 * 第 15 周 : Vue.js 1 -- 先進的前端單頁應用框架
