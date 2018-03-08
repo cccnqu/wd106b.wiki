@@ -7,8 +7,8 @@
 * 第 7 周 : Node.js -- 檔案與函式庫
 * 第 8 周 : Node.js -- 模組/引用/npm/package.json
 * 第 9 周 : 期中考
-* 第 10 周 : 期中考解答
-* 第 11 周 : DOM 與 HTML 中的 JavaScript 物件
+* 第 10 周 : DOM 與 HTML 中的 JavaScript 物件
+* 第 11 周 : Electron.js
 * 第 12 周 : jQuery
 * 第 13 周 : Vanilla.js -- 原生的 JavaScript API
 * 第 14 周 : Firebase
