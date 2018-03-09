@@ -1,7 +1,5 @@
 # 網頁設計 (金門大學 / 資訊工程系 106 下學期 )
 
-* 課程教材 -- https://mdbookspace.com/view/ccc/js1.md
-
 類型   | 書籍                | 作者
 -------|---------------------|----------
 教科書 | [專為中學生寫的 JavaScript 程式書](https://mdbookspace.com/view/ccc/jsh/) | 陳鍾誠
