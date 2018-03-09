@@ -2,5 +2,6 @@
 
 ## 表單
 
-* https://github.com/cccnqu/wd106b/blob/master/example/01-html/form.htm
-  * https://rawgit.com/cccnqu/wd106b/master/example/01-html/form.htm
+* 表單 -- form/input/textarea/select/radio
+  * [原始碼](https://github.com/cccnqu/wd106b/blob/master/example/01-html/form.htm)
+  * [檢視](https://rawgit.com/cccnqu/wd106b/master/example/01-html/form.htm)
