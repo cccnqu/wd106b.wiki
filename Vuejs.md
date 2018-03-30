@@ -6,3 +6,7 @@
   * Vuex -- https://vuex.vuejs.org/zh-cn/
   * 服務端渲染 -- https://ssr.vuejs.org/zh/
 * 菜鳥 Vue 教程 -- http://www.runoob.com/vue2/vue-tutorial.html
+
+## 更多議題
+* https://github.com/vuejs/awesome-vue#electron
+  * https://github.com/SimulatedGREG/electron-vue
