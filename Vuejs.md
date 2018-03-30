@@ -1,11 +1,16 @@
 # Vue.js
 
 * 官網 -- https://cn.vuejs.org/
+  * Github -- https://github.com/vuejs/vue
   * 相關專案 -- https://github.com/vuejs/awesome-vue
   * 路由 -- https://router.vuejs.org/zh-cn/
   * Vuex -- https://vuex.vuejs.org/zh-cn/
   * 服務端渲染 -- https://ssr.vuejs.org/zh/
 * 菜鳥 Vue 教程 -- http://www.runoob.com/vue2/vue-tutorial.html
+
+## 工具
+
+* https://github.com/vuejs/vue-devtools -- 在瀏覽器中方便除錯 vue.js 的工具
 
 ## 資源
 
