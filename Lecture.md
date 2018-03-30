@@ -15,6 +15,7 @@
   * https://github.com/cccnqu/wd106b/tree/master/example/04-nodejs
   * http://www.runoob.com/nodejs/nodejs-tutorial.html
 * 第 6 週 : Node.js -- JSON 與 物件
+  * http://www.runoob.com/js/js-tutorial.html
   * https://mdbookspace.com/view/jsh/ (6-7 章)
   * https://github.com/cccnqu/wd106b/tree/master/example/04-nodejs
   * http://www.runoob.com/nodejs/nodejs-tutorial.html
