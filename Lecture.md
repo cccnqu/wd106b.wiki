@@ -4,11 +4,12 @@
   * 先不用看 HTML5 的部分，但是可以看 audio/video 標記，其他部份等學會 JavaScript 再看！
 * 第 3 週 : CSS -- style/link/div/transform/a:hover/....
   * http://www.runoob.com/css/css-tutorial.html (可以連 CSS3 一起看,先看到『偽元素』 -- 『導航欄』放下週) 
-* 第 4 週 : CSS 樣板 -- Bootstrap, PureCSS
+* 第 4 週 : CSS 樣板 -- Bootstrap, PureCSS, Font-Awesome
   * http://www.runoob.com/css/css-tutorial.html (從『導航欄』開始) 
   * http://www.runoob.com/bootstrap4/bootstrap4-tutorial.html
   * 看 bootstrap 4 就好， bootstrap 3 已經過時了！
   * https://github.com/cccnqu/wd106b/tree/master/example/03-bootstrap
+  * http://www.runoob.com/font-awesome/fontawesome-tutorial.html
 * 第 5 週 : Node.js -- 基礎 JavaScript
   * https://mdbookspace.com/view/jsh/ (1-5 章)
   * https://github.com/cccnqu/wd106b/tree/master/example/04-nodejs
