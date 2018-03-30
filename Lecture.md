@@ -10,7 +10,10 @@
   * 看 bootstrap 4 就好， bootstrap 3 已經過時了！
   * https://github.com/cccnqu/wd106b/tree/master/example/03-bootstrap
   * http://www.runoob.com/font-awesome/fontawesome-tutorial.html
-* 第 5 週 : Node.js -- 基礎 JavaScript
+* 第 5 週 : 基礎 JavaScript
+  * [JavaScript 菜鳥教程](http://www.runoob.com/js/js-tutorial.html)
+  * Chrome 開發人員工具示範
+  * Node.js 開發環境
   * https://mdbookspace.com/view/jsh/ (1-5 章)
   * https://github.com/cccnqu/wd106b/tree/master/example/04-nodejs
   * http://www.runoob.com/nodejs/nodejs-tutorial.html
