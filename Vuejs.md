@@ -10,6 +10,7 @@
 ## 範例專案
 
 * https://github.com/petervmeijgaard/vue-2-boilerplate
+* https://github.com/bobiscool/iBiu/blob/master/docs/cn.md
 
 ## 更多議題
 * https://github.com/vuejs/awesome-vue#electron
