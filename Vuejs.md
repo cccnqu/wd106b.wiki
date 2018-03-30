@@ -18,6 +18,7 @@
 
 ## 範例專案
 
+* https://vuejs.org/v2/examples/
 * https://github.com/petervmeijgaard/vue-2-boilerplate
 * https://github.com/bobiscool/iBiu/blob/master/docs/cn.md
 * https://github.com/vuejs/vue-hackernews-2.0
