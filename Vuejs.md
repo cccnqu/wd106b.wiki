@@ -7,6 +7,10 @@
   * 服務端渲染 -- https://ssr.vuejs.org/zh/
 * 菜鳥 Vue 教程 -- http://www.runoob.com/vue2/vue-tutorial.html
 
+## 資源
+
+* Vue资源精选 -- http://vue.awesometiny.com/
+
 ## 範例專案
 
 * https://github.com/petervmeijgaard/vue-2-boilerplate
