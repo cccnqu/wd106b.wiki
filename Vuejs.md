@@ -12,6 +12,7 @@
 * https://github.com/petervmeijgaard/vue-2-boilerplate
 * https://github.com/bobiscool/iBiu/blob/master/docs/cn.md
 * https://github.com/vuejs/vue-hackernews-2.0
+* https://github.com/TIGERB/easy-vue
 
 ## 更多議題
 * https://github.com/vuejs/awesome-vue#electron
