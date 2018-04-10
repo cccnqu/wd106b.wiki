@@ -2,6 +2,7 @@
 
 類型   | 書籍                | 作者
 -------|---------------------|----------
+指南 | [2018 年成為 Web 開發人員的路線圖](https://github.com/goodjack/developer-roadmap-chinese)
 教科書 | [專為中學生寫的 JavaScript 程式書](https://mdbookspace.com/view/jsh/) | 陳鍾誠
 教科書 | [用 JavaScript 設計網站](https://mdbookspace.com/view/jsw/) | 陳鍾誠
 教科書 | [學習 JavaScript 進階技術](https://mdbookspace.com/view/jsa/) | 陳鍾誠
