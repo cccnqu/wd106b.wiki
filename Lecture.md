@@ -25,6 +25,7 @@
 * 第 7 週 : DOM+JS 1 -- DOM 與 HTML 中的 JavaScript 物件
   * http://www.runoob.com/htmldom/htmldom-tutorial.html
   * http://www.runoob.com/json/json-tutorial.html
+  * https://github.com/cccnqu/wd106b/tree/master/example/05-vanillajs
 * 第 8 週 : DOM+JS 2 -- (又稱為 Vanilla.js)
   * http://vanilla-js.com/
   * https://gist.github.com/joyrexus/7307312
