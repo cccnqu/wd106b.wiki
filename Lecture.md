@@ -22,33 +22,29 @@
   * https://mdbookspace.com/view/jsh/ (6-7 章)
   * https://github.com/cccnqu/wd106b/tree/master/example/04-nodejs
   * http://www.runoob.com/nodejs/nodejs-tutorial.html
-* 第 7 週 : Node.js -- 檔案與函式庫
-  * https://mdbookspace.com/view/jsh/ (8, 10 章)
-  * https://github.com/cccnqu/wd106b/tree/master/example/04-nodejs
-  * http://www.runoob.com/nodejs/nodejs-tutorial.html
-* 第 8 週 : Node.js -- 模組/引用/npm/package.json
-  * https://mdbookspace.com/view/jsh/ (9 章)
-  * https://github.com/cccnqu/wd106b/tree/master/example/04-nodejs
-  * http://www.runoob.com/nodejs/nodejs-tutorial.html
-* 第 9 週 : 期中考
-* 第 10 週 : DOM+JS 1 -- DOM 與 HTML 中的 JavaScript 物件
+* 第 7 週 : DOM+JS 1 -- DOM 與 HTML 中的 JavaScript 物件
   * http://www.runoob.com/htmldom/htmldom-tutorial.html
   * http://www.runoob.com/json/json-tutorial.html
-* 第 11 週 : DOM+JS 2 -- (又稱為 Vanilla.js)
+* 第 8 週 : DOM+JS 2 -- (又稱為 Vanilla.js)
   * http://vanilla-js.com/
   * https://gist.github.com/joyrexus/7307312
-* 第 12 週 : jQuery -- 主要用來查詢 DOM 的函式庫
+* 第 9 週 : 期中考
+* 第 10 週 : jQuery -- 主要用來查詢 DOM 的函式庫
   * https://gist.github.com/joyrexus/7307312
   * http://www.runoob.com/jquery/jquery-tutorial.html
   * https://github.com/cccnqu/wd106b/tree/master/example/08-jquery
-* 第 13 週 : Electron.js -- 用 HTML/CSS/JavaScript 寫桌面程式
+* 第 11 週 : Canvas - 繪圖
+* 第 12 週 : Electron.js -- 用 HTML/CSS/JavaScript 寫桌面程式
   * https://github.com/cccnqu/wd106b/tree/master/example/05-electronjs
-* 第 14 週 : Firebase -- 讓網頁也可以儲存資料，不須架網站。
+* 第 13 週 : Firebase -- 讓網頁也可以儲存資料，不須架網站。
   * https://github.com/cccnqu/wd106b/tree/master/example/09-firebase
-* 第 15 週 : Vue.js 1 -- 先進的前端單頁應用框架
+* 第 14 週 : Vue.js 1 -- 先進的前端單頁應用框架
   * http://www.runoob.com/vue2/vue-tutorial.html
   * https://github.com/cccnqu/wd106b/tree/master/example/10-vuejs
-* 第 16 週 : Vue.js 2 -- vue init webpack (project)
+* 第 15 週 : Vue.js 2 -- vue init webpack (project)
+  * http://www.runoob.com/vue2/vue-tutorial.html
+  * https://github.com/cccnqu/wd106b/tree/master/example/10-vuejs
+* 第 16 週 : Vue.js 3 -- vue firebase blog
   * http://www.runoob.com/vue2/vue-tutorial.html
   * https://github.com/cccnqu/wd106b/tree/master/example/10-vuejs
 * 第 17 週 : 期末專案繳交
