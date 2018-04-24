@@ -9,7 +9,7 @@
 * [Electron.js](ElectronJs)
 * [Firebase](Firebase)
 * [Vue.js](Vuejs)
-
+* [Es6](Es6)
 
 ## 課程資源
 
