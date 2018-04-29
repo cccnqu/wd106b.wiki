@@ -10,6 +10,7 @@
 * [Firebase](Firebase)
 * [Vue.js](Vuejs)
 * [Es6](Es6)
+* [TypeScript](TypeScript)
 
 ## 課程資源
 
