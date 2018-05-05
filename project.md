@@ -16,4 +16,6 @@
   * https://github.com/Phonbopit/vuejs-blog-with-firebase
 * Wiki
   * https://github.com/livechat/octopus
+* Editor -- https://firepad.io/
+  * https://github.com/auchenberg/firedown
 * https://github.com/firebase/quickstart-js
