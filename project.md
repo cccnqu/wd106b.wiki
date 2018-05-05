@@ -6,5 +6,9 @@
 
 ## 範例
 
-* https://github.com/zulko/eagle.js/
+* 投影片
+  * https://github.com/zulko/eagle.js/
   * Eagle.js is a vue plugin. You need to use eagle.js in your vue app's main file:
+  * https://github.com/henrikingo/impressionist
+* 繪圖板
+  * http://leimi.github.io/drawingboard.js/
