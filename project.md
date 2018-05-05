@@ -14,4 +14,6 @@
   * http://leimi.github.io/drawingboard.js/
 * Blog
   * https://github.com/Phonbopit/vuejs-blog-with-firebase
+* Wiki
+  * https://github.com/livechat/octopus
 * https://github.com/firebase/quickstart-js
