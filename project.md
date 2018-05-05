@@ -12,3 +12,6 @@
   * https://github.com/henrikingo/impressionist
 * 繪圖板
   * http://leimi.github.io/drawingboard.js/
+* Blog
+  * https://github.com/Phonbopit/vuejs-blog-with-firebase
+* https://github.com/firebase/quickstart-js
