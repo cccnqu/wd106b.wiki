@@ -7,3 +7,4 @@
 ## 範例
 
 * https://github.com/zulko/eagle.js/
+  * Eagle.js is a vue plugin. You need to use eagle.js in your vue app's main file:
