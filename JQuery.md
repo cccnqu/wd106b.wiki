@@ -17,3 +17,5 @@ addEventListener()接口已经足够稳定，可以跨平台使用;
 并且我们发现，链式语法不适合做静态分析，
 因为几乎所有jQuery方法返回的结果都是相同的类型。
 ```
+
+* https://flow.org/en/docs/getting-started/
